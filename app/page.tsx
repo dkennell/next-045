@@ -6,8 +6,8 @@ export default function Home() {
   return (
 	<>
 		<motion.div
-			initial={{ opacity: 0, y: 12 }}
-			animate={{ opacity: 1, y: 0 }}
+			initial={{ color: '#FF0000' }}
+			animate={{ color: '#0000FF' }}
 			transition={{ duration: 0.4 }}
 			style={{ fontSize: 24 }}
 		>
